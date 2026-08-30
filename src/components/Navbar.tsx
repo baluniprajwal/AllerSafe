@@ -24,7 +24,6 @@ export function Navbar() {
       </Link>
       
       <div className="flex items-center gap-6 text-[10px] font-mono tracking-widest uppercase">
-        <a href="#" className="hover:opacity-70 transition-opacity hidden lg:block">Patient Portal</a>
         <div className="flex items-center gap-2">
           <span className="text-base">🇮🇳</span>
         </div>
